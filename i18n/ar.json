@@ -1,0 +1,11 @@
+{
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-data` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` it runs a command in the webmail's folder (`--run \"bin/gc.sh\"`), and with `--add-users`, `--cancel-users`, `--sample-data` or `--tidy` it changes it.": "\"` يشغّل أمرًا في مجلد بريد الويب (`--run \"bin/gc.sh\"`)، ومع `--add-users` أو `--cancel-users` أو `--sample-data` أو `--tidy` يغيّره.",
+  "` says what the accounts hold; with `--run \"": "` يذكر ما تحتويه الحسابات؛ ومع `--run \"",
+  "` sets up webship-js with the Roundcube step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Roundcube؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-roundcube-project.sh": "`bash cmd-roundcube-project.sh",
+  "`bash cmd-tools-roundcube-cli.sh": "`bash cmd-tools-roundcube-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "and a mailbox for the workspace account, in a container on DDEV at https://": "وصندوق بريد لحساب مساحة العمل، في حاوية على DDEV على https://",
+  "Roundcube": "Roundcube"
+}
