@@ -1,0 +1,10 @@
+[
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):",
+  "\"` it runs a command in the webmail's folder (`--run \"bin/gc.sh\"`), and with `--add-users`, `--cancel-users`, `--sample-data` or `--tidy` it changes it.",
+  "` says what the accounts hold; with `--run \"",
+  "` sets up webship-js with the Roundcube step pack; `--run` runs the suite.",
+  "`bash cmd-roundcube-project.sh",
+  "`bash cmd-tools-roundcube-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "and a mailbox for the workspace account, in a container on DDEV at https://"
+]
