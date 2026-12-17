@@ -1,5 +1,9 @@
 # @webship.co/workspace-roundcube
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-roundcube) · [GitHub](https://github.com/webship/workspace-roundcube) · [Issues](https://github.com/webship/workspace-roundcube/issues) · [Releases](https://github.com/webship/workspace-roundcube/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/roundcube) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Roundcube for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that makes a real
 webmail in a container — the latest Roundcube 1.x from the project's releases, with a mail server of its own beside it
 (GreenMail, the IMAP and SMTP test server) and its database made by Roundcube's own installer script — a mailbox for
@@ -13,7 +17,7 @@ core draws (start, stop, launch, backup, clone, remove, tests) work on it unchan
 a file of its own (`.ddev/config.roundcube.yaml`), so the Tests menu of the row offers the webmail's test users. A
 webmail builds on DDEV for now: see [Runtimes](#runtimes).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -22,6 +26,8 @@ bash core/scripts/plugins.sh --activate roundcube --with-needs                  
 bash core/scripts/plugins.sh --install roundcube                                       # the builder, the tool, functions, args, AI items
 bash core/scripts/plugins.sh --configure roundcube                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require roundcube --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -295,3 +301,14 @@ After changing a text a person reads, run `WORKSPACE_APP=<core>/core/workspace-a
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Roundcube (the build makes them with its own tools).
+
+| User | Role in Roundcube | What they can do |
+| --- | --- | --- |
+| `alice` | mailbox | Reads and sends mail |
+| `bob` | mailbox | Second mailbox |
+
+Roles as Roundcube documents them: https://github.com/roundcube/roundcubemail/wiki/FAQ
